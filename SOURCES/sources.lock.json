@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "File-HomeDir-1.006.tar.gz",
+      "gost12": "e8b906351f93404dfa5bb42fc2eec92aebf20f9d0563cbbf56b437081c20bb85",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "File-HomeDir-1.006.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/File-HomeDir-1.006.tar.gz",
+      "sha256": "593737c62df0f6dab5d4122e0b4476417945bb6262c33eedc009665ef1548852",
+      "size": 35855,
+      "token": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/File-HomeDir-1.006.tar.gz",
+      "wanted": "File-HomeDir-1.006.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-File-HomeDir",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.006-1",
+    "name": "perl-File-HomeDir",
+    "release": "1",
+    "version": "1.006"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-File-HomeDir.spec",
+    "gost12": "8098d22c166aef0d06e766656fefcb13cd77ab9953fd4d079b2526a808bc5c29",
+    "preprocessed_sha256": "5e2f3851a725fb64da5bc9ed7ebcd434356fb02c5f062967f7d9c81fea26e1a8",
+    "sha256": "710f1af17d2456c04ada7fe4279bf5cb7246511c9c3307ceeb283391d1658724"
+  }
+}

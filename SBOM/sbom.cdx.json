@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-HomeDir"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-HomeDir",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-HomeDir"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.006-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "710f1af17d2456c04ada7fe4279bf5cb7246511c9c3307ceeb283391d1658724"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fc54e938f883cbd7b5a06b6ff61228121873afcc3c8ef1e2cb065ae166c11173"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-HomeDir@1.006-1",
+      "type": "library",
+      "version": "1.006-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "593737c62df0f6dab5d4122e0b4476417945bb6262c33eedc009665ef1548852"
+        }
+      ],
+      "name": "File-HomeDir-1.006.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RE/REHSACK/File-HomeDir-1.006.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "File-HomeDir-1.006.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/File-HomeDir"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-HomeDir",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-HomeDir"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.006-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "710f1af17d2456c04ada7fe4279bf5cb7246511c9c3307ceeb283391d1658724"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fc54e938f883cbd7b5a06b6ff61228121873afcc3c8ef1e2cb065ae166c11173"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-HomeDir@1.006-1",
+      "type": "library",
+      "version": "1.006-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
